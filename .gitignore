@@ -1,0 +1,7 @@
+.env*
+!.env.example
+__pycache__/
+.vercel/
+.pytest_cache/
+.vercel
+.venv/

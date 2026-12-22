@@ -1,0 +1,5 @@
+.env*
+tests/
+scripts/
+.pytest_cache/
+.venv/

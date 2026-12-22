@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "regions": ["fra1"],
+  "rewrites": [{ "source": "/mcp/:secret", "destination": "/api/mcp" }],
+  "functions": { "api/mcp.py": { "maxDuration": 15 } }
+}
